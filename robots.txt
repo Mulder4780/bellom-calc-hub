@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mulder4780.github.io/bellom-calc-hub/sitemap.xml
